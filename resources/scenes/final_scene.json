@@ -1,0 +1,1071 @@
+{
+  "viewportWidth": 800, 
+  "viewportHeight": 600,
+
+  "integrator": {
+    "type": "RAYTRACING",
+    "method": "ONLINE",
+    
+    "maxDepth": 3,
+    "raysPerPixel": 1,
+    "shadowEnabled": false,
+    "boundingBoxActivated": false,
+    
+    "backgroundEnabled": true,
+    "backgroundType": "TEXTURE",
+    "backgroundImage": "images/images360/kris-guico-rsB-he-ye7w-unsplash.jpg"
+  },
+
+  "materials": [
+    {
+      "name": "red",
+      "type": "LAMBERTIAN",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [1.0, 0.0, 0.0],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    },
+    {
+      "name": "yellow",
+      "type": "LAMBERTIAN",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.8, 0.8, 0.0],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    },
+    {
+      "name": "green",
+      "type": "LAMBERTIAN",
+      "shaderType": "DIFFUSE",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.1, 0.5, 0.1],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 1.0
+    },
+    {
+      "name": "edifici",
+      "type": "LAMBERTIAN",
+      "shaderType": "DIFFUSE",
+
+      "ka": [0.10, 0.10, 0.10],
+"kd": [0.70, 0.70, 0.72],
+"ks": [0.20, 0.20, 0.20],
+"shininess": 8.0
+
+    },
+    {
+      "name": "black",
+      "type": "METAL",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.0, 0.0, 0.0],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    },
+    { "name": "grey",
+      "type": "LAMBERTIAN",
+      "shaderType": "DIFFUSE",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.5, 0.5, 0.5],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    },
+    {
+      "name": "white",
+      "type": "LAMBERTIAN",
+      "shaderType": "DIFFUSE",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [1.0, 1.0, 1.0],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    },
+    {
+      "name": "pink",
+      "type": "LAMBERTIAN",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.12, 0.02, 0.12],
+"kd": [1.0, 0.05, 0.75],
+      "ks": [0.95, 0.95, 0.95],
+      "shininess": 45.0
+    },
+    {
+      "name": "marron",
+      "type": "LAMBERTIAN",
+      "shaderType": "DIFFUSE",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.6, 0.3, 0.1],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    },
+    {
+      "name": "blue",
+      "type": "LAMBERTIAN",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.0, 0.0, 1.0],
+      "ks": [1.0, 1.0, 1.0],
+      "shininess": 10.0
+    }
+  ],
+
+  "objects": [
+    {
+      "name": "carretera (C-32)",
+      "type": "BOX",
+      "material": "grey",
+      "min": [-20.0, -1.0, -2.0],
+      "max": [20.0, -0.9, 2.0]
+    },
+    {
+  "name": "2",
+  "type": "BOX",
+  "material": "green",
+  "min": [-50.0, -2.0, -50.0],
+  "max": [50.0, -1.0, 50.0]
+},
+{
+        "name": "3",
+        "type": "BOX",
+        "material": "white",
+        "min": [-0.5, -1.0, -0.1],
+        "max": [0.5, -0.85, 0.1]
+},
+{
+        "name": "4",
+        "type": "BOX",
+        "material": "white",
+        "min": [-2.5, -1.0, -0.1],
+        "max": [-1.5, -0.85, 0.1]
+},
+{
+        "name": "5",
+        "type": "BOX",
+        "material": "white",
+        "min": [-4.5, -1.0, -0.1],
+        "max": [-3.5, -0.85, 0.1]
+},
+{
+        "name": "6",
+        "type": "BOX",
+        "material": "white",
+        "min": [-6.5, -1.0, -0.1],
+        "max": [-5.5, -0.85, 0.1]
+},
+{
+    "name": "7",
+    "type": "BOX",
+    "material": "white",
+    "min": [-8.5, -1.0, -0.1],
+    "max": [-7.5, -0.85, 0.1]
+},
+{
+    "name": "8",
+    "type": "BOX",
+    "material": "white",
+    "min": [1.5, -1.0, -0.1],
+    "max": [2.5, -0.85, 0.1]
+},
+{
+    "name": "9",
+    "type": "BOX",
+    "material": "white",
+    "min": [3.5, -1.0, -0.1],
+    "max": [4.5, -0.85, 0.1]
+},
+{
+    "name": "10",
+    "type": "BOX",
+    "material": "white",
+    "min": [5.5, -1.0, -0.1],
+    "max": [6.5, -0.85, 0.1]
+},
+{
+    "name": "11",
+    "type": "BOX",
+    "material": "white",
+    "min": [7.5, -1.0, -0.1],
+    "max": [8.5, -0.85, 0.1]
+},
+{
+    "name": "12",
+    "type": "BOX",
+    "material": "white",
+    "min": [-10.5, -1.0, -0.1],
+    "max": [-9.5, -0.85, 0.1]
+},
+{
+    "name": "13",
+    "type": "BOX",
+    "material": "white",
+    "min": [-12.5, -1.0, -0.1],
+    "max": [-11.5, -0.85, 0.1]
+},
+{
+    "name": "14",
+    "type": "BOX",
+    "material": "white",
+    "min": [-14.5, -1.0, -0.1],
+    "max": [-13.5, -0.85, 0.1]
+},
+{
+    "name": "15",
+    "type": "BOX",
+    "material": "white",
+    "min": [-16.5, -1.0, -0.1],
+    "max": [-15.5, -0.85, 0.1]
+},
+{
+    "name": "16",
+    "type": "BOX",
+    "material": "white",
+    "min": [-18.5, -1.0, -0.1],
+    "max": [-17.5, -0.85, 0.1]
+},
+{
+    "name": "17",
+    "type": "BOX",
+    "material": "white",
+    "min": [-20.0, -1.0, -0.1],
+    "max": [-19.0, -0.85, 0.1]
+},
+{
+    "name": "18",
+    "type": "BOX",
+    "material": "white",
+    "min": [9.5, -1.0, -0.1],
+    "max": [10.5, -0.85, 0.1]
+},
+{
+    "name": "19",
+    "type": "BOX",
+    "material": "white",
+    "min": [11.5, -1.0, -0.1],
+    "max": [12.5, -0.85, 0.1]
+},
+{
+    "name": "20",
+    "type": "BOX",
+    "material": "white",
+    "min": [13.5, -1.0, -0.1],
+    "max": [14.5, -0.85, 0.1]
+},
+{
+    "name": "21",
+    "type": "BOX",
+    "material": "white",
+    "min": [15.5, -1.0, -0.1],
+    "max": [16.5, -0.85, 0.1]
+},
+{
+    "name": "22",
+    "type": "BOX",
+    "material": "white",
+    "min": [17.5, -1.0, -0.1],
+    "max": [18.5, -0.85, 0.1]
+},
+{
+    "name": "23",
+    "type": "BOX",
+    "material": "white",
+    "min": [19.0, -1.0, -0.1],
+    "max": [20.0, -0.85, 0.1]
+}
+,
+{ "name": "cotxe",
+"type": "BOX",
+"material": "red",
+"min": [-4, -1.0, -1.5],
+"max": [-2.5, -0.25, -0.5]}
+,
+{
+    "name": "roda1",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-3.75, -0.75, -0.65],
+    "radius": 0.25
+},
+{
+    "name": "roda2",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-2.75, -0.75, -0.65],
+    "radius": 0.25
+},
+{
+    "name": "roda5",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-3.75, -0.75, -1.35],
+    "radius": 0.25
+},
+{
+    "name": "roda6",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-2.75, -0.75, -1.35],
+    "radius": 0.25
+}
+
+,
+{"name": "cotxe2",
+"type": "BOX",
+"material": "pink",
+"min": [3, -1.0, 0.5],
+"max": [4.5, -0.25, 1.5]},
+{
+    "name": "roda3",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [3.25, -0.75, 1.35],
+    "radius": 0.25
+},
+{
+    "name": "roda4",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [4.25, -0.75, 1.35],
+    "radius": 0.25
+},
+{
+    "name": "roda7",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [3.25, -0.75, 0.65],
+    "radius": 0.25
+}
+,
+{
+    "name": "roda8",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [4.25, -0.75, 0.65],
+    "radius": 0.25
+},
+
+{"name": "cotxe3",
+"type": "BOX",
+"material": "yellow",
+"min": [-8, -1.0, 0.5],
+"max": [-6.5, -0.25, 1.5]},
+{
+    "name": "roda9",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-7.75, -0.75, 1.35],
+    "radius": 0.25
+},
+{
+    "name": "roda10",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-6.75, -0.75, 1.35],
+    "radius": 0.25
+},
+{
+    "name": "roda11",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-7.75, -0.75, 0.65],
+    "radius": 0.25
+}
+,
+{
+    "name": "roda12",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [-6.75, -0.75, 0.65],
+    "radius": 0.25
+},
+{
+    "name": "cotxe_blau",
+    "type": "BOX",
+    "material": "blue",
+    "min": [0.5, -1.0, -1.5],
+    "max": [2.0, -0.25, -0.5]
+},
+{
+    "name": "roda_blau1",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [0.75, -0.75, -0.65],
+    "radius": 0.25
+},
+{
+    "name": "roda_blau2",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [1.75, -0.75, -0.65],
+    "radius": 0.25
+},
+{
+    "name": "roda_blau3",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [0.75, -0.75, -1.35],
+    "radius": 0.25
+},
+{
+    "name": "roda_blau4",
+    "type": "SPHERE",
+    "material": "black",
+    "center": [1.75, -0.75, -1.35],
+    "radius": 0.25
+},
+{
+    "name": "edificio1",
+    "type": "BOX",
+    "material": "black",
+    "min": [-10.0, -1.0, -4.0],
+    "max": [-6.5, 5.0, -2.0]
+},
+{
+    "name": "edificio2",
+    "type": "BOX",
+    "material": "black",
+    "min": [-6.0, -1.0, -4.0],
+    "max": [-4.0, 3.0, -2.0]
+},
+{
+    "name": "edificio3",
+    "type": "BOX",
+    "material": "black",
+    "min": [-3.5, -1.0, -4.0],
+    "max": [-0.5, 4.0, -2.0]
+},
+{
+    "name": "edificio4",
+    "type": "BOX",
+    "material": "black",
+    "min": [0.0, -1.0, -4.0],
+    "max": [3.0, 3.0, -2.0]
+},
+{
+    "name": "edificio5",
+    "type": "BOX",
+    "material": "black",
+    "min": [3.5, -1.0, -4.0],
+    "max": [6.5, 4.0, -2.0]
+},
+{
+    "name": "edificio6",
+    "type": "BOX",
+    "material": "black",
+    "min": [7.0, -1.0, -4.0],
+    "max": [10.0, 5.0, -2.0]
+},
+{
+    "name": "valla",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-20.5, -0.50, 2.0],
+    "max": [20.5, -0.45, 2.05]
+},
+{
+    "name": "palovalla_-10.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-10.0, -1.0, 2.0],
+    "max": [-9.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-9.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-9.5, -1.0, 2.0],
+    "max": [-9.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-9.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-9.0, -1.0, 2.0],
+    "max": [-8.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-10.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-10.5, -1.0, 2.0],
+    "max": [-10.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-11.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-11.0, -1.0, 2.0],
+    "max": [-10.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-11.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-11.5, -1.0, 2.0],
+    "max": [-11.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-12.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-12.0, -1.0, 2.0],
+    "max": [-11.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-12.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-12.5, -1.0, 2.0],
+    "max": [-12.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-13.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-13.0, -1.0, 2.0],
+    "max": [-12.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-13.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-13.5, -1.0, 2.0],
+    "max": [-13.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-14.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-14.0, -1.0, 2.0],
+    "max": [-13.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-14.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-14.5, -1.0, 2.0],
+    "max": [-14.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-15.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-15.0, -1.0, 2.0],
+    "max": [-14.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-15.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-15.5, -1.0, 2.0],
+    "max": [-15.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-16.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-16.0, -1.0, 2.0],
+    "max": [-15.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-16.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-16.5, -1.0, 2.0],
+    "max": [-16.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-17.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-17.0, -1.0, 2.0],
+    "max": [-16.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-17.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-17.5, -1.0, 2.0],
+    "max": [-17.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-18.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-18.0, -1.0, 2.0],
+    "max": [-17.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-18.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-18.5, -1.0, 2.0],
+    "max": [-18.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-19.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-19.0, -1.0, 2.0],
+    "max": [-18.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-19.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-19.5, -1.0, 2.0],
+    "max": [-19.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-20.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-20.0, -1.0, 2.0],
+    "max": [-19.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_10.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [10.5, -1.0, 2.0],
+    "max": [10.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_11.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [11.0, -1.0, 2.0],
+    "max": [11.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_11.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [11.5, -1.0, 2.0],
+    "max": [11.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_12.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [12.0, -1.0, 2.0],
+    "max": [12.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_12.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [12.5, -1.0, 2.0],
+    "max": [12.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_13.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [13.0, -1.0, 2.0],
+    "max": [13.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_13.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [13.5, -1.0, 2.0],
+    "max": [13.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_14.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [14.0, -1.0, 2.0],
+    "max": [14.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_14.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [14.5, -1.0, 2.0],
+    "max": [14.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_15.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [15.0, -1.0, 2.0],
+    "max": [15.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_15.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [15.5, -1.0, 2.0],
+    "max": [15.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_16.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [16.0, -1.0, 2.0],
+    "max": [16.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_16.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [16.5, -1.0, 2.0],
+    "max": [16.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_17.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [17.0, -1.0, 2.0],
+    "max": [17.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_17.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [17.5, -1.0, 2.0],
+    "max": [17.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_18.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [18.0, -1.0, 2.0],
+    "max": [18.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_18.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [18.5, -1.0, 2.0],
+    "max": [18.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_19.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [19.0, -1.0, 2.0],
+    "max": [19.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_19.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [19.5, -1.0, 2.0],
+    "max": [19.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_20.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [20.0, -1.0, 2.0],
+    "max": [20.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-8.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-8.5, -1.0, 2.0],
+    "max": [-8.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-8.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-8.0, -1.0, 2.0],
+    "max": [-7.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-7.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-7.5, -1.0, 2.0],
+    "max": [-7.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-7.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-7.0, -1.0, 2.0],
+    "max": [-6.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-6.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-6.5, -1.0, 2.0],
+    "max": [-6.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-6.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-6.0, -1.0, 2.0],
+    "max": [-5.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-5.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-5.5, -1.0, 2.0],
+    "max": [-5.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-5.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-5.0, -1.0, 2.0],
+    "max": [-4.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-4.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-4.5, -1.0, 2.0],
+    "max": [-4.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-4.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-4.0, -1.0, 2.0],
+    "max": [-3.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-3.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-3.5, -1.0, 2.0],
+    "max": [-3.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-3.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-3.0, -1.0, 2.0],
+    "max": [-2.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-2.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-2.5, -1.0, 2.0],
+    "max": [-2.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-2.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-2.0, -1.0, 2.0],
+    "max": [-1.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-1.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-1.5, -1.0, 2.0],
+    "max": [-1.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-1.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-1.0, -1.0, 2.0],
+    "max": [-0.95, -0.5, 2.05]
+},
+{
+    "name": "palovalla_-0.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [-0.5, -1.0, 2.0],
+    "max": [-0.45, -0.5, 2.05]
+},
+{
+    "name": "palovalla_0.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [0.0, -1.0, 2.0],
+    "max": [0.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_0.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [0.5, -1.0, 2.0],
+    "max": [0.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_1.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [1.0, -1.0, 2.0],
+    "max": [1.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_1.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [1.5, -1.0, 2.0],
+    "max": [1.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_2.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [2.0, -1.0, 2.0],
+    "max": [2.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_2.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [2.5, -1.0, 2.0],
+    "max": [2.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_3.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [3.0, -1.0, 2.0],
+    "max": [3.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_3.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [3.5, -1.0, 2.0],
+    "max": [3.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_4.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [4.0, -1.0, 2.0],
+    "max": [4.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_4.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [4.5, -1.0, 2.0],
+    "max": [4.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_5.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [5.0, -1.0, 2.0],
+    "max": [5.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_5.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [5.5, -1.0, 2.0],
+    "max": [5.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_6.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [6.0, -1.0, 2.0],
+    "max": [6.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_6.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [6.5, -1.0, 2.0],
+    "max": [6.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_7.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [7.0, -1.0, 2.0],
+    "max": [7.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_7.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [7.5, -1.0, 2.0],
+    "max": [7.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_8.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [8.0, -1.0, 2.0],
+    "max": [8.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_8.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [8.5, -1.0, 2.0],
+    "max": [8.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_9.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [9.0, -1.0, 2.0],
+    "max": [9.05, -0.5, 2.05]
+},
+{
+    "name": "palovalla_9.5",
+    "type": "BOX",
+    "material": "marron",
+    "min": [9.5, -1.0, 2.0],
+    "max": [9.55, -0.5, 2.05]
+},
+{
+    "name": "palovalla_10.0",
+    "type": "BOX",
+    "material": "marron",
+    "min": [10.0, -1.0, 2.0],
+    "max": [10.05, -0.5, 2.05]
+}
+
+  ],
+
+  "camera": {
+    "lookFrom": [0.0, 1.5, 5],
+    "lookAt": [0, 0, 0],
+    "vup": [0, 1, 0],
+    "vfov": 90.00,
+    "znear": 0.1,
+    "zfar": 100.0,
+    "aspectRatio": 2.111,
+    "pixelsX": 600
+  },
+
+  "lighting": {
+    "globalAmbientLight": [ 0.3, 0.3, 0.3],
+    "lights" : [
+      {
+        "name": "defaultLight",
+        "type": "POINTLIGHT",
+        "Ia": [0.0, 0.0, 0.0],
+        "Id": [1.5, 1.5, 1.5],
+        "Is": [2.0, 2.0, 2.0],
+        "a": 1.0,
+        "b": 0.0,
+        "c": 0.01,
+        "position": [2, 8, 5]
+      }
+    ]
+  }
+}

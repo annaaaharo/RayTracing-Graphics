@@ -1,0 +1,194 @@
+{
+  "viewportWidth": 800, 
+  "viewportHeight": 600,
+
+  "integrator": {
+    "type": "RAYCASTING",
+    "method": "ONLINE",
+    
+    "maxDepth": 0,
+    "raysPerPixel": 1,
+    "shadowEnabled": true,
+    "boundingBoxActivated": false,
+    
+    "backgroundEnabled": false,
+    "backgroundType": "COLOR",
+    "backgroundColorTop": [0.5, 0.7, 1],
+    "backgroundColorBottom": [ 1, 1, 1]
+  },
+
+  "materials": [
+    {
+      "name": "matTaula",
+      "type": "LAMBERTIAN",
+      "shaderType": "BLINNPHONG",
+      "ka": [0.183, 0.383, 0.182],
+      "kd": [0.183, 0.383, 0.182],
+      "ks": [0.0, 0.0, 0.0],
+      "kt": [0.0, 0.0, 0.0],
+      "nut": 0.0,
+      "shininess": 0.0
+    },
+    {
+      "name": "matB1",
+      "type": "METAL",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.9, 0.36, 0.36],
+      "ks": [0.3, 0.3, 0.3],
+      "kt": [0.0, 0.0, 0.0],
+      "nut": 0.0,
+      "shininess": 100.0
+    },
+    {
+      "name": "matB2",
+      "type": "METAL",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.36, 0.9, 0.36],
+      "ks": [0.3, 0.3, 0.3],
+      "kt": [0.0, 0.0, 0.0],
+      "nut": 0.0,
+      "shininess": 100.0
+    },
+    {
+      "name": "matB3",
+      "type": "METAL",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.95, 0.54, 0.0],
+      "ks": [0.3, 0.3, 0.3],
+      "kt": [0.0, 0.0, 0.0],
+      "nut": 0.0,
+      "shininess": 100.0
+    },
+    {
+      "name": "matB4",
+      "type": "METAL",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.36, 0.36, 0.9],
+      "ks": [0.3, 0.3, 0.3],
+      "kt": [0.0, 0.0, 0.0],
+      "nut": 0.0,
+      "shininess": 100.0
+    },
+     {
+      "name": "matB5",
+      "type": "METAL",
+      "shaderType": "BLINNPHONG",
+
+      "ka": [0.2, 0.2, 0.2],
+      "kd": [0.05, 0.05, 0.05],
+      "ks": [0.3, 0.3, 0.3],
+      "kt": [0.0, 0.0, 0.0],
+      "nut": 0.0,
+      "shininess": 100.0
+    },
+        {
+        "name": "matB6",
+        "type": "METAL",
+        "shaderType": "BLINNPHONG",
+
+        "ka": [0.2, 0.2, 0.2],
+        "kd": [0.95, 0.92, 0.06],
+        "ks": [0.3, 0.3, 0.3],
+        "kt": [0.0, 0.0, 0.0],
+        "nut": 0.0,
+        "shininess": 100.0
+        }
+
+
+  ],
+
+  "objects": [
+    {
+      "name": "Taula",
+      "type": "SPHERE",
+      "material": "matTaula",
+      
+      "center": [6.0, -1001.0, -100.0],
+      "radius": 1000.0
+    },
+    {
+      "name": "Bola1",
+      "type": "SPHERE",
+      "material": "matB1",
+      
+      "center": [0.0, -1.5, -20.0],
+      "radius": 3.0
+    },    
+    {
+      "name": "Bola2",
+      "type": "SPHERE",
+      "material": "matB2",
+      
+      "center": [-3.0, 0.0, -23.0],
+      "radius": 3.0
+    },   
+    {
+      "name": "Bola3",
+      "type": "SPHERE",
+      "material": "matB3",
+      
+      "center": [3.0, 0.0, -23.0],
+      "radius": 3.0
+    },
+    {
+      "name": "Bola4",
+      "type": "SPHERE",
+      "material": "matB4",
+      
+      "center": [-6.0, 1.5, -26.0],
+      "radius": 3.0
+    },
+    {
+      "name": "Bola5",
+      "type": "SPHERE",
+      "material": "matB5",
+      
+      "center": [0.0, 1.5, -26.0],
+      "radius": 3.0
+    },
+    {
+      "name": "Bola6",
+      "type": "SPHERE",
+      "material": "matB6",
+      
+      "center": [6.0, 1.5, -26.0],
+      "radius": 3.0
+    }
+  ],
+
+  "camera": {
+    "lookFrom": [0.0, 0.0, 2.0],
+    "lookAt": [0.0, 0.0, -1.0],
+    "vup": [0, 1, 0],
+    "vfov": 50.00,
+    "znear": 0.1,
+    "zfar": 100.0,
+    "aspectRatio": 2.111,
+    "pixelsX": 600
+  },
+
+  "lighting": {
+    "globalAmbientLight": [ 0.1, 0.1, 0.1],
+    "lights" : [
+      {
+        "name": "defaultLight",
+        "type": "POINTLIGHT",
+        "Ia": [0.5, 0.5, 0.5],
+        "Id": [0.784, 0.784, 0.784],
+        "Is": [0.5, 0.784, 1.0],
+        "a": 1.0,
+        "b": 0.0,
+        "c": 0.0,
+        "position": [0.0, 2.5, 0.0]
+      }
+    ]
+  }
+}
